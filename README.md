@@ -5,8 +5,8 @@
 I architect, self-host, and deploy production-grade **n8n automation systems** and **multimodal AI agents** that eliminate repetitive manual operations across sales, finance auditing, and customer engagement.
 
 * 🌐 **Live Portfolio & Interactive AI Sales Assistant:** [olusholaautomation.com.ng](https://olusholaautomation.com.ng)
-* 📂 **Flagship Production Workflows:** [olushola-automation-workflows](https://github.com)
-* 💬 **Book a Workflow Audit:** [Chat on WhatsApp](https://wa.me)
+* 📂 **Flagship Production Workflows:** [olushola-automation-workflows](https://github.com/sholadavid67-dotcom)
+* 💬 **Book a Workflow Audit:** [Chat on WhatsApp]([https://wa.me](https://wa.me/2349151039265?text=Hi%20Olushola%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20automate%20a%20workflow%20for%20my%20business)
 * 📍 **Location:** Lagos, Nigeria
 
 ---
